@@ -46,3 +46,43 @@ Unity 입문 학습을 위해 골드메탈의 유튜브 강좌를 따라 만든 
 | `GameManagerLogic` | 아이템 개수 UI, 낙하 시 재시작 |
 | `CameraMove` | 카메라 추적 |
 | `ItemCan` | 아이템 회전 |
+
+## 시작하기
+
+### 요구 사항
+- Windows 64-bit
+- Unity 설치는 필요 없습니다.
+
+### 설치 및 실행
+
+```bash
+git clone https://github.com/SeomunSol/Unity_12.git
+```
+
+`Unity_12/guru_12/guru_12/guru__12.exe`를 실행합니다.
+`guru__12_Data` 폴더 등 주변 파일이 함께 있어야 합니다.
+
+### 조작법
+
+| 키 | 동작 |
+|---|---|
+| 방향키 / `W` `A` `S` `D` | 이동 |
+| `Space` | 점프 |
+
+## 폴더 구조
+
+```text
+Unity_12/
+├── README.md
+├── .gitignore
+└── guru_12/
+    └── guru_12/
+        ├── guru__12.exe              # 게임 실행 파일
+        ├── UnityPlayer.dll           # Unity 런타임
+        ├── UnityCrashHandler64.exe
+        ├── MonoBleedingEdge/         # Mono 런타임
+        └── guru__12_Data/
+            ├── Managed/              # 컴파일된 DLL (게임 코드: Assembly-CSharp.dll)
+            ├── Resources/
+            └── level0 ~ level2       # 스테이지 3개
+```
